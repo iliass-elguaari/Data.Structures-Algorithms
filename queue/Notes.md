@@ -1,27 +1,23 @@
 # Queues
 
-## Idea
-- **FIFO**: first in, first out. Like a line at Tim Hortons.
-- Operations: `enqueue(v)` (add at the back), `dequeue()` (remove from the front), `front()`, `size()`, `isEmpty()`.
+- FIFO = first in, first out
+- like a line, first person there gets served first
+- enqueue (add at the back), dequeue (remove from the front), front (look at the first one)
 
-## Built on a singly linked list
-- **Enqueue at the tail, dequeue at the head.**
-  - `enqueue` = `addLast` (O(1) because we keep a tail pointer)
-  - `dequeue` = `removeFirst` (O(1))
-- The other way round breaks: dequeue would be `removeLast`, which is O(n) since a node doesn't know the one before it.
+## using a linked list
+- add at the **tail**, remove from the **head**
+- enqueue = addLast (O(1) because we have a tail pointer)
+- dequeue = removeFirst (O(1))
+- the other way around doesn't work well, removing from the tail is O(n)
 
-## Array version: circular buffer
-- Keep `front` and `size`. The back is at `(front + size) % capacity`.
-- Wrapping around with `%` means you never shift elements, so both operations are O(1).
-- When it's full, copy into a bigger array starting from `front`.
+## using an array (circular)
+- keep the index of the front and the size
+- back of the queue is at (front + size) % capacity
+- the % makes it wrap around so you never have to shift stuff
 
-## Uses
-- Printer jobs, requests waiting for a server, BFS on a graph or tree (visit level by level).
+## where it's used
+- printer queue, requests waiting on a server, BFS (go level by level)
 
-## Stack vs queue
-| | Stack | Queue |
-|---|---|---|
-| Order | LIFO | FIFO |
-| Add | push (top) | enqueue (back) |
-| Remove | pop (top) | dequeue (front) |
-| Linked list ends | both at the head | add at tail, remove at head |
+## stack vs queue
+- stack: LIFO, add and remove at the same end
+- queue: FIFO, add at one end and remove at the other
