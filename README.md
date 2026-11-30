@@ -1,6 +1,6 @@
 # Data Structures and Algorithms
 
-My notes and Java implementations for CSI2110 (Data Structures and Algorithms) at uOttawa. Each topic has its own folder with a `Notes.md` and the code, plus tests that check it.
+My notes on data structures and algorithms, with a Java implementation and tests for each one. Every topic has its own folder with a `Notes.md` and the code.
 
 ## Concepts learned
 - Singly linked lists ([notes](singly-linked-list/Notes.md), [code](singly-linked-list/SinglyLinkedList.java))
