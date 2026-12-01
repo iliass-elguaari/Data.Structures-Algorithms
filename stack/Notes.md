@@ -20,3 +20,6 @@
   - "(()" -> fails, one ( left over
 
 pop or peek on an empty stack should throw an exception, not return null
+
+## pages
+![stacks](pages/stack.jpg)

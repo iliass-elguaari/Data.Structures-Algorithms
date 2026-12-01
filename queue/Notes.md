@@ -14,6 +14,12 @@
 - keep the index of the front and the size
 - back of the queue is at (front + size) % capacity
 - the % makes it wrap around so you never have to shift stuff
+- N = 11, front = 7, size = 3 -> next free spot is (7 + 3) % 11 = 10, after that it wraps to 0
+- front = rear happens when it's full **and** when it's empty, that's why you also keep the size
+
+## deque (double-ended queue)
+- add and remove at both ends: insertFirst, insertLast, removeFirst, removeLast
+- use a doubly linked list so every one of those is O(1)
 
 ## where it's used
 - printer queue, requests waiting on a server, BFS (go level by level)
@@ -21,3 +27,7 @@
 ## stack vs queue
 - stack: LIFO, add and remove at the same end
 - queue: FIFO, add at one end and remove at the other
+
+## pages
+![stack, queue and deque](pages/stack-queue-deque.jpg)
+![circular queue in an array](pages/circular-queue.jpg)
