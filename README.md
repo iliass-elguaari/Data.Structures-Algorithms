@@ -1,28 +1,24 @@
 # Data Structures and Algorithms
 
-My notes on data structures and algorithms, with a Java implementation and tests for each one. Every topic has its own folder with a `Notes.md` and the code.
+My notes on data structures and algorithms. Every topic has its own folder with my notes and pictures of the pages that matter. Linked lists, stacks and queues also have a Java implementation with tests.
 
 ## Concepts learned
+- Big-O, Omega and Theta, analysing loops ([notes](big-o/Notes.md))
 - Singly linked lists ([notes](singly-linked-list/Notes.md), [code](singly-linked-list/SinglyLinkedList.java))
-  - add/remove at both ends, get, indexOf, remove by value
-  - reversing in place with three pointers
-  - finding the middle with slow and fast pointers
-- Stacks on a linked list ([notes](stack/Notes.md), [code](stack/LinkedStack.java))
-  - balanced brackets checker
-- Queues on a linked list ([notes](queue/Notes.md), [code](queue/LinkedQueue.java))
-
-## To be added
-- Array-based stack and circular queue
-- Doubly linked lists
-- Big-O analysis
-- Heaps and priority queues (up-heap and down-heap bubbling)
-- Binary trees and traversals (preorder, inorder, postorder, BFS)
-- Binary search trees
-- Hash tables
-- Sorting algorithms
+- Stacks, with a balanced brackets checker ([notes](stack/Notes.md), [code](stack/LinkedStack.java))
+- Queues, circular queues and deques ([notes](queue/Notes.md), [code](queue/LinkedQueue.java))
+- Trees: depth, height, preorder / postorder / breadth-first ([notes](trees/Notes.md))
+- Binary trees: traversals, node counts, array representation ([notes](binary-trees/Notes.md))
+- Heaps: up-heap, down-heap, bottom-up construction, heap sort ([notes](heaps/Notes.md))
+- Binary search trees ([notes](binary-search-trees/Notes.md))
+- AVL trees and rotations ([notes](avl-trees/Notes.md))
+- Multi-way search trees, (2,4) trees and B-trees ([notes](multi-way-and-b-trees/Notes.md))
+- Graphs: edge list, adjacency list, adjacency matrix ([notes](graphs/Notes.md))
+- Graph traversals: DFS and BFS ([notes](graph-traversals/Notes.md))
+- Dijkstra's shortest path algorithm ([notes](dijkstra/Notes.md))
 
 ## Running the tests
-Needs Java 17 or newer.
+For the topics with code. Needs Java 17 or newer.
 
 ```bash
 ./run-tests.sh
