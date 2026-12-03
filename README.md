@@ -17,6 +17,7 @@ My notes on data structures and algorithms. Every topic has its own folder with 
 - Graph traversals: DFS and BFS ([notes](graph-traversals/Notes.md))
 - Dijkstra's shortest path algorithm ([notes](dijkstra/Notes.md))
 - Hash tables: hash functions, chaining, linear probing, load factor ([notes](hash-tables/Notes.md))
+- Merge sort and quick sort: divide and conquer, pivots, best and worst cases ([notes](merge-and-quick-sort/Notes.md))
 
 ## Running the tests
 For the topics with code. Needs Java 17 or newer.
