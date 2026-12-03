@@ -15,7 +15,8 @@ My notes on data structures and algorithms. Every topic has its own folder with 
 - Multi-way search trees, (2,4) trees and B-trees ([notes](multi-way-and-b-trees/Notes.md))
 - Graphs: edge list, adjacency list, adjacency matrix ([notes](graphs/Notes.md))
 - Graph traversals: DFS and BFS ([notes](graph-traversals/Notes.md))
-- Dijkstra's shortest path algorithm ([notes](dijkstra/Notes.md))
+- Dijkstra's shortest path algorithm, why it works and how fast it is ([notes](dijkstra/Notes.md))
+- Minimum spanning trees: Prim's and Kruskal's algorithms ([notes](minimum-spanning-trees/Notes.md))
 - Hash tables: hash functions, chaining, linear probing, load factor ([notes](hash-tables/Notes.md))
 - Merge sort and quick sort: divide and conquer, pivots, best and worst cases ([notes](merge-and-quick-sort/Notes.md))
 
