@@ -26,7 +26,7 @@
 - outer loop to n with an i *= 2 loop inside -> O(n log n)
 - prefix averages with a loop to i inside a loop to n -> 1 + 2 + ... + n = O(n^2)
 
-## pages
+## my handwritten pages
 ![asymptotic notation](pages/asymptotic-notation.jpg)
 ![big theta and proofs](pages/big-theta.jpg)
 ![analysing loops](pages/loop-analysis.jpg)

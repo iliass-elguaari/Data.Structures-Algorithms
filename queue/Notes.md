@@ -28,6 +28,6 @@
 - stack: LIFO, add and remove at the same end
 - queue: FIFO, add at one end and remove at the other
 
-## pages
+## my handwritten pages
 ![stack, queue and deque](pages/stack-queue-deque.jpg)
 ![circular queue in an array](pages/circular-queue.jpg)

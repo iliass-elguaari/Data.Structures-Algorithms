@@ -16,7 +16,7 @@
 - **adjacency list**: each vertex keeps a list of its edges. space O(n + m). incidentEdges(v) = O(deg(v)), areAdjacent(v, w) = O(min(deg(v), deg(w)))
 - **adjacency matrix**: n x n table, A[i][j] = 1 if there's an edge. space O(n^2) (lots of wasted 0s), areAdjacent = O(1), incidentEdges = O(n)
 
-## pages
+## my handwritten pages
 ![graph basics](pages/graph-basics.jpg)
 ![properties and the edge list](pages/properties-edge-list.jpg)
 ![adjacency matrix and list](pages/adjacency-matrix-list.jpg)

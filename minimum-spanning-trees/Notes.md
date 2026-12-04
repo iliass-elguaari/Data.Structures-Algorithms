@@ -58,6 +58,6 @@ cost = 99   (same MST as prim)
 in kruskal, the next smallest edge connects two vertices that are already in the same piece. take it or skip it?
 answer: skip it, it would make a cycle
 
-## my pages
+## my handwritten pages
 ![Spanning trees and how many there are](pages/spanning-trees.jpg)
 ![Prim and Kruskal](pages/prim-and-kruskal.jpg)

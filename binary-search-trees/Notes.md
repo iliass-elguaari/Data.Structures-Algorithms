@@ -16,6 +16,6 @@
 - one child: the child takes its place
 - two children: replace it with the **inorder successor** (smallest in the right subtree), then remove that one
 
-## pages
+## my handwritten pages
 ![BST worksheet](pages/bst-traversals.jpg)
 ![insert and rebuilding from traversals](pages/bst-insert.jpg)

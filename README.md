@@ -2,6 +2,10 @@
 
 My notes on data structures and algorithms. Every topic has its own folder with my notes and pictures of the pages that matter. Linked lists, stacks and queues also have a Java implementation with tests.
 
+**Handwritten by me.** I take all my notes by hand in GoodNotes. Every photo in this repo is a page from my own notebook. Most topics end with a "my handwritten pages" section showing the pages they were typed up from. Here's one of my pages (AVL tree rotations, [notes](avl-trees/Notes.md)):
+
+<img src="avl-trees/pages/rotations.jpg" alt="One of my handwritten pages: AVL tree rotations" width="420">
+
 ## Concepts learned
 - Big-O, Omega and Theta, analysing loops ([notes](big-o/Notes.md))
 - Singly linked lists ([notes](singly-linked-list/Notes.md), [code](singly-linked-list/SinglyLinkedList.java))

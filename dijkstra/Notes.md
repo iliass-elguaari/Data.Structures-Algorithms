@@ -48,7 +48,7 @@ unsorted list + adj. matrix    O(n^2)
 - heap + adjacency list is the best one for sparse graphs (few edges)
 - for a dense graph (m close to n^2) the simple O(n^2) version is just as good
 
-## pages
+## my handwritten pages
 ![Dijkstra example](pages/dijkstra.jpg)
 ![Dijkstra table](pages/dijkstra-table.jpg)
 ![Subpath optimality, the algorithm and performance](pages/dijkstra-algorithm-and-performance.jpg)

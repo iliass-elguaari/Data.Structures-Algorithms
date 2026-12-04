@@ -22,6 +22,6 @@
 - depth of L = 3, height of the tree = 3
 - descendants of D: E, F, L, M. ancestors of M: E, D, A
 
-## pages
+## my handwritten pages
 ![tree words](pages/tree-basics.jpg)
 ![depth, height and traversals](pages/depth-height-traversals.jpg)

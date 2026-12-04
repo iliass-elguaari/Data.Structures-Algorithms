@@ -24,7 +24,7 @@
   - **fusion**: sibling has nothing to spare. pull the parent key down and merge with the sibling
 - in a (2,4) tree: sibling is a 2-node (1 key) -> fusion. 3-node or 4-node -> transfer
 
-## pages
+## my handwritten pages
 ![m-way search tree](pages/m-way-search-tree.jpg)
 ![B-tree rules and insert](pages/b-tree-insert.jpg)
 ![m-way vs B-tree, transfer and fusion](pages/delete-transfer-fusion.jpg)

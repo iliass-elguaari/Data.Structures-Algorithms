@@ -28,6 +28,6 @@
 ## counting nodes recursively
 - count(node) = count(left) + count(right) + 1, it's a postorder, O(n) since every node is visited once
 
-## pages
+## my handwritten pages
 ![binary trees and traversals](pages/binary-tree-traversals.jpg)
 ![node counts, height and array indexes](pages/binary-tree-properties.jpg)

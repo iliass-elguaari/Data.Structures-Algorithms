@@ -19,7 +19,7 @@
 ## remove
 - remove like a BST, then go up and fix every unbalanced node on the way (there can be more than one)
 
-## pages
+## my handwritten pages
 ![balance factor](pages/balance-factor.jpg)
 ![rotations](pages/rotations.jpg)
 ![insert 62 and deletions](pages/avl-insert-delete.jpg)

@@ -21,7 +21,7 @@
 - push a vertex when you step onto it, pop it when you back out of a dead end
 - when you reach the target the stack is the path (find 2 -> 6 gave 2, 1, 5, 4, 6)
 
-## pages
+## my handwritten pages
 ![DFS and BFS](pages/dfs-bfs.jpg)
 ![path finding and the BFS algorithm](pages/path-finding-bfs.jpg)
 ![back edges and cross edges](pages/back-cross-edges.jpg)

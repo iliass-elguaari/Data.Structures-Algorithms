@@ -21,5 +21,5 @@
 
 pop or peek on an empty stack should throw an exception, not return null
 
-## pages
+## my handwritten pages
 ![stacks](pages/stack.jpg)

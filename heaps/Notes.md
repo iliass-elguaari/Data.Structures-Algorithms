@@ -26,7 +26,7 @@
 - the array splits into a heap part (unsorted) and a sorted part that grows from the back
 - O(n log n)
 
-## pages
+## my handwritten pages
 ![insert and remove](pages/heap-insert-remove.jpg)
 ![bottom-up construction](pages/bottom-up-construction.jpg)
 ![heap sort and exercises](pages/heap-sort.jpg)
