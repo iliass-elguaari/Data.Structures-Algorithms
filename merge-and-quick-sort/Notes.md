@@ -1,54 +1,115 @@
 # Merge Sort and Quick Sort
 
 - both are **divide and conquer**: split the problem into smaller pieces, solve those, put the answers back together
-- both beat the simple sorts (bubble, insertion, selection are O(n^2))
+- both beat the simple sorts ([insertion, selection, bubble](../simple-sorts/Notes.md) are O(n²))
 - heap sort (from [heaps](../heaps/Notes.md)) is the other O(n log n) one
 
 ## merge sort
-1. **divide**: cut the list in half
-2. **recur**: sort each half (keep cutting until a piece has 1 element, which is already sorted)
-3. **conquer**: **merge** the two sorted halves, compare the front of each and take the smaller one each time
-
-example: 38 27 43 3 9 82 10
+recursive algorithm:
+1. **divide**: cut the list in half at mid = ⌊(l + h) / 2⌋
+2. **recur**: merge sort each half (keep cutting until a piece has 1 element, which is already sorted)
+3. **conquer**: **merge** the two sorted halves
 ```
-split    [38 27 43 3]          [9 82 10]
-split    [38 27] [43 3]        [9 82] [10]
-merge    [27 38] [3 43]        [9 82] [10]
-merge    [3 27 38 43]          [9 10 82]
-merge    [3 9 10 27 38 43 82]
+MergeSort(l, h)
+    if l < h
+        mid = ⌊(l + h) / 2⌋
+        MergeSort(l, mid)
+        MergeSort(mid + 1, h)
+        merge(l, mid, h)
 ```
-merging [3 27 38 43] with [9 10 82]: 3, then 9, then 10, then 27, 38, 43, then what's left (82)
+- the merging happens on the way back up, like a **post-order** traversal of the tree of splits
 
+example from my page: 9 3 7 5 6 4 8 2
+```
+split    [9 3 7 5]        [6 4 8 2]
+split    [9 3] [7 5]      [6 4] [8 2]
+merge    [3 9] [5 7]      [4 6] [2 8]
+merge    [3 5 7 9]        [2 4 6 8]
+merge    [2 3 4 5 6 7 8 9]
+```
+
+## how merging works
+- compare the **first item** of each sorted list, move the smaller one to the output, repeat
+- when one list runs out, copy over the leftovers of the other one
+
+S1 = 1 9 17 19 23 28 31, S2 = 2 3 8 13 15 22 29
+- 1 vs 2 -> 1, then 9 vs 2 -> 2, 9 vs 3 -> 3, 9 vs 8 -> 8, 9 vs 13 -> 9, 17 vs 13 -> 13, ...
+- result: 1 2 3 8 9 13 15 17 19 22 23 28 29 31
+```
+merge(A, B)
+    S = empty sequence                     (the output)
+    while A and B both have items          (take the smaller first item, move it to S)
+        if A.first() < B.first()
+            S.insertLast(A.remove(A.first()))
+        else
+            S.insertLast(B.remove(B.first()))
+    while A not empty: move the rest of A to S      (the leftovers)
+    while B not empty: move the rest of B to S
+    return S
+```
 - the tree of splits has **log n levels** and each level does **n** work merging -> **O(n log n) always** (best, average, worst)
-- needs an extra array to merge into -> O(n) extra space
+- needs an extra array to merge into -> **not in place**, O(n) extra space
 - **stable**: equal values keep their order
 
 ## quick sort
-1. **pick a pivot** (here: the last element)
-2. **partition**: L = smaller than the pivot, E = equal, G = bigger
-3. sort L and G the same way, answer is L + E + G (no merge step needed)
+- the idea: an element is in its **sorted position** if everything on its left is smaller and everything on its right is bigger
+- pick a **pivot**, put it in its sorted position, then quick sort the left side and the right side
 
-example: 7 2 9 4 3 8 5 (pivot 5)
+### non-in-place version (L, E, G)
+1. pick a pivot (here the last element)
+2. phase 1: scan every element left to right and distribute it into **smaller**, **equal**, **bigger**. keep doing it on each part
+3. phase 2: when everything is split, join them back going up (smaller + equal + bigger)
+
+example from my page: 8 3 7 2 9 4 5 (pivot 5)
 ```
-pivot 5   L = [2 4 3]     E = [5]   G = [7 9 8]
-pivot 3   [2] 3 [4]                 pivot 8   [7] 8 [9]
+pivot 5   smaller = [3 2 4]      bigger = [8 7 9]
+pivot 4   [3 2] 4                pivot 9   [8 7] 9
+pivot 2   2 [3]                  pivot 7   7 [8]
 result    2 3 4 5 7 8 9
 ```
 
+### in-place version (two pointers)
+- same array, just pointers and swaps
+- pivot = last element of the subarray
+- **L** moves right, looking for a value **greater than or equal** to the pivot
+- **R** moves left, looking for a value **smaller** than the pivot
+- when both stop, **swap** them and keep going
+- when L and R **cross**, swap the pivot with the element at L. the pivot is now in its sorted spot
+- quick sort the left part and the right part again
+
+example from my page: 85 24 63 45 17 31 96 50 (pivot 50)
+```
+L stops at 85, R stops at 31   swap   31 24 63 45 17 85 96 50
+L stops at 63, R stops at 17   swap   31 24 17 45 63 85 96 50
+L stops at 63, R stops at 45   crossed -> swap pivot with 63
+                                      31 24 17 45 [50] 85 96 63
+quick sort again:  [31 24 17 45]      [85 96 63]
+```
+
+### running time
 - average **O(n log n)**: a decent pivot splits the list about in half
-- worst **O(n^2)**: the pivot is always the smallest or biggest (like picking the last element of an already sorted list), so every split is n-1 and 0
-- fix: pick a **random pivot** or the median of 3, then the bad case almost never happens
-- can be done **in place** (swap around the pivot with two pointers) so it doesn't need the extra array, that's why it's usually faster in practice
+- worst **O(n²)**: the pivot is always the smallest or biggest (like the last element of an already sorted list), so every split is n-1 and 0
+- fix: pick a **random pivot**, then the bad case almost never happens (that's why it's called a randomized algorithm)
+- in place, so no extra array -> **fastest in practice** for big inputs
 - **not stable**
 
-## side by side
+## all the sorts side by side
 ```
-              best        average     worst       extra space   stable
-merge sort    n log n     n log n     n log n     O(n)          yes
-quick sort    n log n     n log n     n^2         O(log n)      no
-heap sort     n log n     n log n     n log n     O(1)          no
+                 worst       best        notes
+selection sort   n²          n²          in place, few swaps
+insertion sort   n²          n           in place, good for small or nearly sorted inputs
+bubble sort      n²          n (opt.)    in place, rarely used
+merge sort       n log n     n log n     NOT in place (O(n) extra), good for huge inputs
+quick sort       n²          n log n     in place, average n log n, fastest in practice
+heap sort        n log n     n log n     in place, fast for large inputs
 ```
 
-## quick question
-quick sort with "last element as pivot" on 1 2 3 4 5 6: how many levels deep does it go, and what's the running time?
-answer: 6 levels (each pivot is the biggest, so G is empty and L has everything else) -> O(n^2)
+## quick check
+in-place quick sort on 27 8 32 14 6 25 19 20 (pivot 20). what does the array look like after the first partition?
+answer: L stops at 27, R at 19 -> swap. L stops at 32, R at 6 -> swap. then they cross at 32 -> swap with the pivot:
+19 8 6 14 **20** 25 27 32
+
+## my handwritten pages
+![Merge sort](pages/merge-sort.jpg)
+![How merging works](pages/merging.jpg)
+![In-place quick sort](pages/in-place-quicksort.jpg)
