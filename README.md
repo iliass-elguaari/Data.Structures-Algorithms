@@ -1,31 +1,91 @@
 # Data Structures and Algorithms
 
-My notes on data structures and algorithms. Every topic has its own folder with my notes and pictures of the pages that matter. Linked lists, stacks and queues also have a Java implementation with tests.
+My notes on data structures and algorithms, from Big-O to graphs, hashing and sorting. Linked lists, stacks and queues also have a Java implementation with tests.
 
-**Handwritten by me.** I take all my notes by hand in GoodNotes. Every photo in this repo is a page from my own notebook. Most topics end with a "my handwritten pages" section showing the pages they were typed up from. Here's one of my pages (AVL tree rotations, [notes](avl-trees/Notes.md)):
+[![Tests](https://github.com/iliass-elguaari/Data.Structures-Algorithms/actions/workflows/tests.yml/badge.svg)](https://github.com/iliass-elguaari/Data.Structures-Algorithms/actions/workflows/tests.yml) ![Topics](https://img.shields.io/badge/topics-19-informational) ![Java 17](https://img.shields.io/badge/Java-17-orange) ![Notes](https://img.shields.io/badge/notes-handwritten-yellow)
 
-<img src="avl-trees/pages/rotations.jpg" alt="One of my handwritten pages: AVL tree rotations" width="420">
+**Handwritten by me.** I take all my notes by hand in GoodNotes, and every photo in this repo is a page from my own notebook. Each topic folder has a `Notes.md` that types the page up in plain words, usually with a small example and a quick question to check I get it, and ends with the handwritten pages it came from. Short on time? Start with the [review sheet](review-sheet/Notes.md), my summary of everything on a few pages.
 
-## Concepts learned
-- Big-O, Omega and Theta, analysing loops ([notes](big-o/Notes.md))
-- Singly linked lists ([notes](singly-linked-list/Notes.md), [code](singly-linked-list/SinglyLinkedList.java))
-- Stacks, with a balanced brackets checker ([notes](stack/Notes.md), [code](stack/LinkedStack.java))
-- Queues, circular queues and deques ([notes](queue/Notes.md), [code](queue/LinkedQueue.java))
-- Trees: depth, height, preorder / postorder / breadth-first ([notes](trees/Notes.md))
-- Binary trees: traversals, node counts, array representation ([notes](binary-trees/Notes.md))
-- Heaps: up-heap, down-heap, bottom-up construction, heap sort ([notes](heaps/Notes.md))
-- Binary search trees ([notes](binary-search-trees/Notes.md))
-- AVL trees and rotations ([notes](avl-trees/Notes.md))
-- Multi-way search trees, (2,4) trees and B-trees ([notes](multi-way-and-b-trees/Notes.md))
-- Graphs: edge list, adjacency list, adjacency matrix ([notes](graphs/Notes.md))
-- Graph traversals: DFS and BFS ([notes](graph-traversals/Notes.md))
-- Dijkstra's shortest path algorithm, why it works and how fast it is ([notes](dijkstra/Notes.md))
-- Minimum spanning trees: Prim's and Kruskal's algorithms ([notes](minimum-spanning-trees/Notes.md))
-- Hash tables: hash codes and compression, separate chaining, linear and quadratic probing, double hashing ([notes](hash-tables/Notes.md))
-- Insertion, selection and bubble sort ([notes](simple-sorts/Notes.md))
-- Merge sort and quick sort: divide and conquer, merging, in-place partitioning, all sorts compared ([notes](merge-and-quick-sort/Notes.md))
-- Bucket sort, lexicographic sort and radix sort ([notes](bucket-and-radix-sort/Notes.md))
-- Review sheet: my summary of all of the above on a few pages, with the tree formulas ([notes](review-sheet/Notes.md))
+## A few of my pages
+
+<table>
+<tr>
+<td width="50%" valign="top">
+<a href="avl-trees/Notes.md"><img src="avl-trees/pages/rotations.jpg" alt="My handwritten page: AVL tree rotations" width="100%"></a>
+<p><b>AVL tree rotations</b><br>When an insert or delete makes one side two levels taller, a single or double rotation puts the tree back in balance, so search stays O(log n).<br><a href="avl-trees/Notes.md">Read the notes →</a></p>
+</td>
+<td width="50%" valign="top">
+<a href="heaps/Notes.md"><img src="heaps/pages/bottom-up-construction.jpg" alt="My handwritten page: Building a heap bottom-up" width="100%"></a>
+<p><b>Building a heap bottom-up</b><br>Put everything in the array, then down-heap each parent from the last one back to the root. That's O(n), faster than n inserts at O(n log n).<br><a href="heaps/Notes.md">Read the notes →</a></p>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="graph-traversals/Notes.md"><img src="graph-traversals/pages/dfs-bfs.jpg" alt="My handwritten page: DFS and BFS" width="100%"></a>
+<p><b>DFS and BFS</b><br>Depth-first goes as deep as it can with a stack, breadth-first goes level by level with a queue. With an adjacency list both run in O(n + m).<br><a href="graph-traversals/Notes.md">Read the notes →</a></p>
+</td>
+<td width="50%" valign="top">
+<a href="minimum-spanning-trees/Notes.md"><img src="minimum-spanning-trees/pages/prim-and-kruskal.jpg" alt="My handwritten page: Prim's and Kruskal's algorithms" width="100%"></a>
+<p><b>Prim's and Kruskal's algorithms</b><br>Two ways to connect every vertex for the lowest total cost: Prim grows one tree, Kruskal takes the smallest edge left and skips any that would make a cycle.<br><a href="minimum-spanning-trees/Notes.md">Read the notes →</a></p>
+</td>
+</tr>
+</table>
+
+## Topics
+
+### Foundations
+
+| Topic | What it covers | Code |
+|---|---|---|
+| [Big-O](big-o/Notes.md) | Big-O, Omega and Theta, analysing loops |  |
+
+### Lists, stacks and queues
+
+| Topic | What it covers | Code |
+|---|---|---|
+| [Singly linked lists](singly-linked-list/Notes.md) | vs arrays, how the methods work, reversing with 3 pointers, finding the middle | [Java](singly-linked-list/SinglyLinkedList.java) |
+| [Stacks](stack/Notes.md) | LIFO, with a balanced brackets checker | [Java](stack/LinkedStack.java) |
+| [Queues](queue/Notes.md) | FIFO, circular queues and deques | [Java](queue/LinkedQueue.java) |
+
+### Trees
+
+| Topic | What it covers | Code |
+|---|---|---|
+| [Trees](trees/Notes.md) | depth, height, preorder / postorder / breadth-first |  |
+| [Binary trees](binary-trees/Notes.md) | traversals, node counts, array representation |  |
+| [Heaps](heaps/Notes.md) | up-heap, down-heap, bottom-up construction, heap sort |  |
+| [Binary search trees](binary-search-trees/Notes.md) | search, insert, remove |  |
+| [AVL trees](avl-trees/Notes.md) | balance factor and rotations |  |
+| [Multi-way and B-trees](multi-way-and-b-trees/Notes.md) | multi-way search trees, (2,4) trees and B-trees |  |
+
+### Graphs
+
+| Topic | What it covers | Code |
+|---|---|---|
+| [Graphs](graphs/Notes.md) | edge list, adjacency list, adjacency matrix |  |
+| [Graph traversals](graph-traversals/Notes.md) | DFS and BFS, path finding, back and cross edges |  |
+| [Dijkstra](dijkstra/Notes.md) | shortest paths, why it works and how fast it is |  |
+| [Minimum spanning trees](minimum-spanning-trees/Notes.md) | Prim's and Kruskal's algorithms |  |
+
+### Hashing
+
+| Topic | What it covers | Code |
+|---|---|---|
+| [Hash tables](hash-tables/Notes.md) | hash codes and compression, separate chaining, linear and quadratic probing, double hashing |  |
+
+### Sorting
+
+| Topic | What it covers | Code |
+|---|---|---|
+| [Simple sorts](simple-sorts/Notes.md) | insertion, selection and bubble sort |  |
+| [Merge sort and quick sort](merge-and-quick-sort/Notes.md) | divide and conquer, merging, in-place partitioning, all sorts compared |  |
+| [Bucket and radix sort](bucket-and-radix-sort/Notes.md) | bucket sort, lexicographic sort and radix sort |  |
+
+### Review
+
+| Topic | What it covers | Code |
+|---|---|---|
+| [Review sheet](review-sheet/Notes.md) | my summary of all of the above on a few pages, with the tree formulas |  |
 
 ## Running the tests
 For the topics with code. Needs Java 17 or newer.
