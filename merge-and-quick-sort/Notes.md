@@ -48,6 +48,21 @@ merge(A, B)
     return S
 ```
 - the tree of splits has **log n levels** and each level does **n** work merging -> **O(n log n) always** (best, average, worst)
+
+### the whole tree drawn out
+second example from my pages: 9 1 6 3 2 8 4 7
+```
+split    [9 1 6 3]              [2 8 4 7]
+split    [9 1]   [6 3]          [2 8]   [4 7]
+split    [9] [1] [6] [3]        [2] [8] [4] [7]
+merge    [1 9]   [3 6]          [2 8]   [4 7]
+merge    [1 3 6 9]              [2 4 7 8]
+merge    [1 2 3 4 6 7 8 9]
+```
+- every level touches all 8 numbers once -> **O(n) per level**
+- 8 -> 4 -> 2 -> 1, you can only halve 8 three times -> **O(log n) levels**
+- levels × work per level = **O(n log n)**
+- (on my page the [6] [3] merge says 6 3, it should be 3 6. the next line, 1 3 6 9, is right)
 - needs an extra array to merge into -> **not in place**, O(n) extra space
 - **stable**: equal values keep their order
 
@@ -111,5 +126,6 @@ answer: L stops at 27, R at 19 -> swap. L stops at 32, R at 6 -> swap. then they
 
 ## my handwritten pages
 ![Merge sort](pages/merge-sort.jpg)
+![Merge sort tree: O(n) per level, O(log n) levels](pages/merge-sort-tree.jpg)
 ![How merging works](pages/merging.jpg)
 ![In-place quick sort](pages/in-place-quicksort.jpg)
