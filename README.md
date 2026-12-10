@@ -25,6 +25,7 @@ My notes on data structures and algorithms. Every topic has its own folder with 
 - Insertion, selection and bubble sort ([notes](simple-sorts/Notes.md))
 - Merge sort and quick sort: divide and conquer, merging, in-place partitioning, all sorts compared ([notes](merge-and-quick-sort/Notes.md))
 - Bucket sort, lexicographic sort and radix sort ([notes](bucket-and-radix-sort/Notes.md))
+- Review sheet: my summary of all of the above on a few pages, with the tree formulas ([notes](review-sheet/Notes.md))
 
 ## Running the tests
 For the topics with code. Needs Java 17 or newer.
