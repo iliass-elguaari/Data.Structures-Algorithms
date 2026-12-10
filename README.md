@@ -35,9 +35,9 @@ My notes on data structures and algorithms, from Big-O to graphs, hashing and so
 
 ### Foundations
 
-| Topic | What it covers | Code |
-|---|---|---|
-| [Big-O](big-o/Notes.md) | Big-O, Omega and Theta, analysing loops |  |
+| Topic | What it covers |
+|---|---|
+| [Big-O](big-o/Notes.md) | Big-O, Omega and Theta, analysing loops |
 
 ### Lists, stacks and queues
 
@@ -49,43 +49,43 @@ My notes on data structures and algorithms, from Big-O to graphs, hashing and so
 
 ### Trees
 
-| Topic | What it covers | Code |
-|---|---|---|
-| [Trees](trees/Notes.md) | depth, height, preorder / postorder / breadth-first |  |
-| [Binary trees](binary-trees/Notes.md) | traversals, node counts, array representation |  |
-| [Heaps](heaps/Notes.md) | up-heap, down-heap, bottom-up construction, heap sort |  |
-| [Binary search trees](binary-search-trees/Notes.md) | search, insert, remove |  |
-| [AVL trees](avl-trees/Notes.md) | balance factor and rotations |  |
-| [Multi-way and B-trees](multi-way-and-b-trees/Notes.md) | multi-way search trees, (2,4) trees and B-trees |  |
+| Topic | What it covers |
+|---|---|
+| [Trees](trees/Notes.md) | depth, height, preorder / postorder / breadth-first |
+| [Binary trees](binary-trees/Notes.md) | traversals, node counts, array representation |
+| [Heaps](heaps/Notes.md) | up-heap, down-heap, bottom-up construction, heap sort |
+| [Binary search trees](binary-search-trees/Notes.md) | search, insert, remove |
+| [AVL trees](avl-trees/Notes.md) | balance factor and rotations |
+| [Multi-way and B-trees](multi-way-and-b-trees/Notes.md) | multi-way search trees, (2,4) trees and B-trees |
 
 ### Graphs
 
-| Topic | What it covers | Code |
-|---|---|---|
-| [Graphs](graphs/Notes.md) | edge list, adjacency list, adjacency matrix |  |
-| [Graph traversals](graph-traversals/Notes.md) | DFS and BFS, path finding, back and cross edges |  |
-| [Dijkstra](dijkstra/Notes.md) | shortest paths, why it works and how fast it is |  |
-| [Minimum spanning trees](minimum-spanning-trees/Notes.md) | Prim's and Kruskal's algorithms |  |
+| Topic | What it covers |
+|---|---|
+| [Graphs](graphs/Notes.md) | edge list, adjacency list, adjacency matrix |
+| [Graph traversals](graph-traversals/Notes.md) | DFS and BFS, path finding, back and cross edges |
+| [Dijkstra](dijkstra/Notes.md) | shortest paths, why it works and how fast it is |
+| [Minimum spanning trees](minimum-spanning-trees/Notes.md) | Prim's and Kruskal's algorithms |
 
 ### Hashing
 
-| Topic | What it covers | Code |
-|---|---|---|
-| [Hash tables](hash-tables/Notes.md) | hash codes and compression, separate chaining, linear and quadratic probing, double hashing |  |
+| Topic | What it covers |
+|---|---|
+| [Hash tables](hash-tables/Notes.md) | hash codes and compression, separate chaining, linear and quadratic probing, double hashing |
 
 ### Sorting
 
-| Topic | What it covers | Code |
-|---|---|---|
-| [Simple sorts](simple-sorts/Notes.md) | insertion, selection and bubble sort |  |
-| [Merge sort and quick sort](merge-and-quick-sort/Notes.md) | divide and conquer, merging, in-place partitioning, all sorts compared |  |
-| [Bucket and radix sort](bucket-and-radix-sort/Notes.md) | bucket sort, lexicographic sort and radix sort |  |
+| Topic | What it covers |
+|---|---|
+| [Simple sorts](simple-sorts/Notes.md) | insertion, selection and bubble sort |
+| [Merge sort and quick sort](merge-and-quick-sort/Notes.md) | divide and conquer, merging, in-place partitioning, all sorts compared |
+| [Bucket and radix sort](bucket-and-radix-sort/Notes.md) | bucket sort, lexicographic sort and radix sort |
 
 ### Review
 
-| Topic | What it covers | Code |
-|---|---|---|
-| [Review sheet](review-sheet/Notes.md) | my summary of all of the above on a few pages, with the tree formulas |  |
+| Topic | What it covers |
+|---|---|
+| [Review sheet](review-sheet/Notes.md) | my summary of all of the above on a few pages, with the tree formulas |
 
 ## Running the tests
 For the topics with code. Needs Java 17 or newer.
