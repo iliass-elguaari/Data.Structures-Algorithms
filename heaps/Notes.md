@@ -2,7 +2,7 @@
 
 - **min-heap**: a complete binary tree where every parent is smaller than its children, so the smallest is at the root
 - max-heap is the opposite
-- stored in an array: children of i at 2i + 1 and 2i + 2
+- stored in an array in BFS order (level by level): children of i at 2i + 1 and 2i + 2, parent at ⌊(i - 1) / 2⌋
 
 ## insert (up-heap)
 - put the new key at the end (next free spot on the last level)
@@ -30,3 +30,4 @@
 ![insert and remove](pages/heap-insert-remove.jpg)
 ![bottom-up construction](pages/bottom-up-construction.jpg)
 ![heap sort and exercises](pages/heap-sort.jpg)
+![heap in an array and upheap](../review-sheet/pages/heap-array-and-upheap.jpg)
