@@ -98,6 +98,16 @@ preorder M K B F T, inorder B K F M T -> M is the root, B K F on the left (K wit
 - left child 2i + 1, right child 2i + 2, parent ⌊(i - 1) / 2⌋
 - **upheap bubbling** (insert): put the new key at the next available position, compare with the parent, swap if it's smaller, repeat
 
+## the rest of my review
+the last review pages went straight into their topics:
+- [heaps](../heaps/Notes.md#all-4-operations-at-a-glance): the 4 operations and their running times in one table
+- [binary search trees](../binary-search-trees/Notes.md#remove): deleting with the predecessor or successor, and a BST as a map
+- [AVL trees](../avl-trees/Notes.md#examples-from-my-review): inserting 1 to 5 and 50, 20, 35, 70, 60
+- [(2,4) trees](../multi-way-and-b-trees/Notes.md#24-tree-example-from-my-review): inserting 1 to 10, then transfer and fusion
+- [graphs](../graphs/Notes.md#properties-n--v-m--e): degree sums and the most edges you can have
+- [Dijkstra](../dijkstra/Notes.md#example-from-my-review-start-at-a): the rules and a full table
+- [minimum spanning trees](../minimum-spanning-trees/Notes.md): Prim's and Kruskal's rules
+
 ## quick check
 a full binary tree has 303 nodes. how many leaves?
 answer: leaves = (n + 1) / 2 = 304 / 2 = **152** (and 151 internal, one less)

@@ -4,7 +4,7 @@ My notes on data structures and algorithms, from Big-O to graphs, hashing and so
 
 [![Tests](https://github.com/iliass-elguaari/Data.Structures-Algorithms/actions/workflows/tests.yml/badge.svg)](https://github.com/iliass-elguaari/Data.Structures-Algorithms/actions/workflows/tests.yml) ![Topics](https://img.shields.io/badge/topics-19-informational) ![Java 17](https://img.shields.io/badge/Java-17-orange) ![Notes](https://img.shields.io/badge/notes-handwritten-yellow)
 
-**Handwritten by me.** I take all my notes by hand in GoodNotes, and every photo in this repo is a page from my own notebook. Each topic folder has a `Notes.md` that types the page up in plain words, usually with a small example and a quick question to check I get it, and ends with the handwritten pages it came from. Short on time? Start with the [review sheet](review-sheet/Notes.md), my summary of everything on a few pages.
+**Handwritten by me.** I take all my notes by hand in GoodNotes, and every photo in this repo is a page from my own notebook. Each topic folder has a `Notes.md` that types the page up in plain words, usually with a small example and a quick question to check I get it, and ends with the handwritten pages it came from. The notebook is finished: every topic is in, and the last pages of my final review are folded into the topics they belong to. Short on time? Start with the [review sheet](review-sheet/Notes.md), my summary of everything on a few pages.
 
 ## A few of my pages
 
@@ -15,8 +15,8 @@ My notes on data structures and algorithms, from Big-O to graphs, hashing and so
 <p><b>AVL tree rotations</b><br>When an insert or delete makes one side two levels taller, a single or double rotation puts the tree back in balance, so search stays O(log n).<br><a href="avl-trees/Notes.md">Read the notes →</a></p>
 </td>
 <td width="50%" valign="top">
-<a href="heaps/Notes.md"><img src="heaps/pages/bottom-up-construction.jpg" alt="My handwritten page: Building a heap bottom-up" width="100%"></a>
-<p><b>Building a heap bottom-up</b><br>Put everything in the array, then down-heap each parent from the last one back to the root. That's O(n), faster than n inserts at O(n log n).<br><a href="heaps/Notes.md">Read the notes →</a></p>
+<a href="binary-search-trees/Notes.md"><img src="binary-search-trees/pages/deletion-review.jpg" alt="My handwritten page: Deleting from a binary search tree" width="100%"></a>
+<p><b>Deleting from a binary search tree</b><br>A node with two children is replaced by its inorder predecessor (largest on the left) or its inorder successor (smallest on the right), so the BST rule still holds.<br><a href="binary-search-trees/Notes.md">Read the notes →</a></p>
 </td>
 </tr>
 <tr>
@@ -52,20 +52,20 @@ My notes on data structures and algorithms, from Big-O to graphs, hashing and so
 | Topic | What it covers |
 |---|---|
 | [Trees](trees/Notes.md) | depth, height, preorder / postorder / breadth-first |
-| [Binary trees](binary-trees/Notes.md) | traversals, node counts, array representation |
-| [Heaps](heaps/Notes.md) | up-heap, down-heap, bottom-up construction, heap sort |
-| [Binary search trees](binary-search-trees/Notes.md) | search, insert, remove |
-| [AVL trees](avl-trees/Notes.md) | balance factor and rotations |
-| [Multi-way and B-trees](multi-way-and-b-trees/Notes.md) | multi-way search trees, (2,4) trees and B-trees |
+| [Binary trees](binary-trees/Notes.md) | full, perfect and complete trees, node count formulas, rebuilding a tree from its traversals, array representation |
+| [Heaps](heaps/Notes.md) | priority queues, up-heap, down-heap, bottom-up vs top-down construction, heap sort, all running times in one table |
+| [Binary search trees](binary-search-trees/Notes.md) | search, insert, remove with the inorder predecessor or successor, using a BST as a map |
+| [AVL trees](avl-trees/Notes.md) | balance factor, the 4 rotations, worked inserts, why an AVL tree makes a good map |
+| [Multi-way and B-trees](multi-way-and-b-trees/Notes.md) | multi-way search trees, (2,4) trees and B-trees, splitting on overflow, transfer and fusion on underflow |
 
 ### Graphs
 
 | Topic | What it covers |
 |---|---|
-| [Graphs](graphs/Notes.md) | edge list, adjacency list, adjacency matrix |
+| [Graphs](graphs/Notes.md) | edge counts and degree sums, edge list, adjacency list, adjacency matrix |
 | [Graph traversals](graph-traversals/Notes.md) | DFS and BFS, path finding, back and cross edges |
-| [Dijkstra](dijkstra/Notes.md) | shortest paths, why it works and how fast it is |
-| [Minimum spanning trees](minimum-spanning-trees/Notes.md) | Prim's and Kruskal's algorithms |
+| [Dijkstra](dijkstra/Notes.md) | shortest paths step by step, why it works and how fast it is |
+| [Minimum spanning trees](minimum-spanning-trees/Notes.md) | Prim's and Kruskal's algorithms, their rules and running times |
 
 ### Hashing
 
