@@ -9,6 +9,20 @@
 3. **relaxation**: for each edge (u, v), if d[u] + w(u, v) < d[v] then d[v] = d[u] + w(u, v)
 4. mark it visited, repeat until everything is visited
 
+## the formula
+D(v) = min( D(v), D(u) + w(u, v) ): keep the old distance unless going through u is cheaper
+- A -> C costs 10 straight, but A -> B -> C is 2 + 3 = 5, so the cheaper path wins
+
+## example from my review (start at A)
+edges: A-B 4, A-C 5, B-D 3, C-D 1, C-E 3, D-E 1
+```
+visit A    B:4  C:5  D:∞  E:∞
+visit B    B:4  C:5  D:7  E:∞     (4 + 3)
+visit C    B:4  C:5  D:6  E:8     (5 + 1 beats 7, 5 + 3)
+visit D    B:4  C:5  D:6  E:7     (6 + 1 beats 8)
+visit E    done: B 4, C 5, D 6, E 7
+```
+
 ## example from my page (start at 1)
 - 1 -> 2 is 2, so d[2] = 2. 2 -> 3 is 1, so d[3] = 3 (better than going 1 -> 3 directly)
 - end: d[2] = 2, d[3] = 3, d[4] = 8, d[5] = 6, d[6] = 9
@@ -46,9 +60,11 @@ unsorted list + adj. list      O(n^2)
 unsorted list + adj. matrix    O(n^2)
 ```
 - heap + adjacency list is the best one for sparse graphs (few edges)
+- on my review I wrote it as O(n log n): that's the same O((n + m) log n) when m is about 2n, so it only holds for sparse graphs
 - for a dense graph (m close to n^2) the simple O(n^2) version is just as good
 
 ## my handwritten pages
 ![Dijkstra example](pages/dijkstra.jpg)
 ![Dijkstra table](pages/dijkstra-table.jpg)
 ![Subpath optimality, the algorithm and performance](pages/dijkstra-algorithm-and-performance.jpg)
+![The rules and a full example](pages/dijkstra-review.jpg)

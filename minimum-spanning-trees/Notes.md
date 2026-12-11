@@ -19,9 +19,18 @@
 - three different spanning trees cost 14, 13 and 9
 - MST = 2-4, 2-3, 1-4 -> **cost 9**
 
+smallest example from my review: A-B 2, A-C 6, A-D 8, B-D 4, C-D 3 -> MST = A-B, B-D, C-D, total 2 + 4 + 3 = **9**
+
 ## 1. Prim's algorithm
 - grow **one tree** from a start: always add the cheapest edge that connects the tree to a new vertex
 - start with the smallest edge in the graph (or any vertex)
+- it's very close to dijkstra, the one difference: prim picks the cheapest **edge** into the tree, dijkstra picks the shortest **total distance** from the start
+
+rules:
+1. start at any vertex
+2. look at all the edges connecting a vertex inside the tree to a vertex outside
+3. choose the cheapest one
+4. add that edge and its new vertex, repeat
 
 my graph (7 vertices): 1-2 28, 1-6 10, 2-3 16, 2-7 14, 3-4 12, 4-5 22, 4-7 18, 5-6 25, 5-7 24
 ```
@@ -36,7 +45,11 @@ cost = 10 + 25 + 22 + 12 + 16 + 14 = 99, 6 edges
 - time: O(n^2) simple, O((n + m) log n) with a heap (like dijkstra)
 
 ## 2. Kruskal's algorithm
-- sort all edges, **always take the smallest edge left**, and **skip it if it makes a cycle**
+rules:
+1. sort all the edges by increasing weight
+2. select the cheapest remaining edge
+3. skip it if it creates a cycle
+4. stop when you have n - 1 edges
 - the picked edges can be in separate pieces at first, they join up at the end
 ```
 10 (1-6) take    12 (3-4) take    14 (2-7) take    16 (2-3) take
@@ -61,3 +74,5 @@ answer: skip it, it would make a cycle
 ## my handwritten pages
 ![Spanning trees and how many there are](pages/spanning-trees.jpg)
 ![Prim and Kruskal](pages/prim-and-kruskal.jpg)
+![MST definition and Prim's rules](pages/mst-and-prim-rules.jpg)
+![Kruskal's rules](pages/kruskal-rules.jpg)

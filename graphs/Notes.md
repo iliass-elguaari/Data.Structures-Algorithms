@@ -6,6 +6,8 @@
 
 ## properties (n = |V|, m = |E|)
 - directed: 0 <= m <= n(n - 1). undirected: 0 <= m <= n(n - 1) / 2
+- 10 vertices -> at most 10 · 9 / 2 = **45** edges undirected, 10 · 9 = **90** directed
+- **sum of the degrees**: undirected = **2m** (every edge touches 2 vertices, so it's counted twice). directed: the out-degrees add up to **m**
 - dense = lots of edges, sparse = few
 - **path**: sequence of vertices where each pair is connected by an edge. **simple path**: no vertex repeats
 - **cycle**: path that starts and ends at the same vertex. **simple cycle**: no repeats except start/end
@@ -20,3 +22,4 @@
 ![graph basics](pages/graph-basics.jpg)
 ![properties and the edge list](pages/properties-edge-list.jpg)
 ![adjacency matrix and list](pages/adjacency-matrix-list.jpg)
+![properties table, DFS and BFS on a small tree](pages/graph-properties-dfs-bfs.jpg)
